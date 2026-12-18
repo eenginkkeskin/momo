@@ -1,0 +1,4 @@
+# Keep repository public-safe: only version.txt is tracked
+*
+!version.txt
+!.gitignore
