@@ -1,4 +1,5 @@
-# Keep repository public-safe: only version.txt is tracked
+# Keep repository public-safe: only version.txt and README.md are tracked
 *
 !version.txt
+!README.md
 !.gitignore
